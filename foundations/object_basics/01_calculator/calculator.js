@@ -7,11 +7,8 @@ const subtract = function(a, b) {
 };
 
 const sum = function(arr) {
-	let total = 0;
-  for (let i = 0; i < arr.length; i++) {
-    total += arr[i]
-  }
-  return total
+  const sum = arr.reduce((total, sum) => sum + total, 0)
+  return sum;
 };
 
 const multiply = function() {
