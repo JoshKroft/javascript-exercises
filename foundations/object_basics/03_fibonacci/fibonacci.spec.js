@@ -19,13 +19,13 @@ describe('fibonacci', () => {
   test('doesn\'t accept 0', () => {
     expect(fibonacci(0)).toBe("OOPS");
   });
-  test.skip('doesn\'t accept negatives', () => {
+  test('doesn\'t accept negatives', () => {
     expect(fibonacci(-25)).toBe("OOPS");
   });
-  test.skip('doesn\'t accept NaN', () => {
+  test('doesn\'t accept NaN', () => {
     expect(fibonacci(NaN)).toBe("OOPS");
   });
-  test.skip('doesn\'t accept non-numbers types', () => {
+  test('doesn\'t accept non-numbers types', () => {
     expect(fibonacci("0")).toBe("OOPS");
     expect(fibonacci([])).toBe("OOPS");
     expect(fibonacci({})).toBe("OOPS");
