@@ -11,8 +11,9 @@ const sum = function(arr) {
   return sum;
 };
 
-const multiply = function() {
-
+const multiply = function(arr) {
+  const multiply = arr.reduce((total, product) => total * product, 1)
+  return multiply;
 };
 
 const power = function() {
